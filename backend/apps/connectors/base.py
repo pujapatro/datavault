@@ -50,3 +50,5 @@ def ingest_datasource(datasource) -> Tuple[pd.DataFrame, dict]:
     if df is None or len(df.columns) == 0:
         raise ConnectorError("Connector returned no columns.")
     return df, schema
+
+# refactor update 6609
