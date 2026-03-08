@@ -53,3 +53,5 @@ class ReportDownloadView(APIView):
         if not os.path.exists(path) or ".." in filename:
             return Response({"detail": "Not found"}, status=404)
         return FileResponse(open(path, "rb"), content_type="application/pdf")
+
+# refactor update 4626
