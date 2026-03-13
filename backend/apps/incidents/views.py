@@ -56,3 +56,5 @@ class IncidentCommentsView(generics.ListCreateAPIView):
 
     def perform_create(self, serializer):
         serializer.save(incident_id=self.kwargs["pk"], author=self.request.user)
+
+# refactor update 6537
