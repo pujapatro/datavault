@@ -5,3 +5,5 @@ class ConnectorsConfig(AppConfig):
     default_auto_field = "django.db.models.BigAutoField"
     name = "apps.connectors"
     label = "connectors"
+
+# refactor update 3250
