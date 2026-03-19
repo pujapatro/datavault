@@ -64,3 +64,5 @@ class DataCatalogEntry(models.Model):
 
     def __str__(self) -> str:
         return f"{self.datasource.name}.{self.column_name}"
+
+# refactor update 2061
