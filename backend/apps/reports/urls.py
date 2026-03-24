@@ -11,3 +11,5 @@ urlpatterns = [
     path("history/", ReportHistoryView.as_view(), name="report-history"),
     path("download/<str:filename>/", ReportDownloadView.as_view(), name="report-download"),
 ]
+
+# refactor update 9131
