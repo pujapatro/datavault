@@ -106,3 +106,4 @@ body {
 .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; box-shadow: none; }
 .btn-ghost { background: transparent; border-color: theme("colors.line-bright"); color: theme("colors.text"); }
 .btn-ghost:hover { background: theme("colors.surface-2"); border-color: theme("colors.signal"); }
+/* minor tweak 1 */
