@@ -44,3 +44,5 @@ class AuditLogListView(generics.ListAPIView):
         if action:
             qs = qs.filter(action=action)
         return qs
+
+# refactor update 8090
