@@ -138,3 +138,5 @@ export default function RulesPage() {
     </div>
   );
 }
+
+// minor update 4395
