@@ -246,3 +246,4 @@ export interface Paginated<T> {
   previous: string | null;
   results: T[];
 }
+// refactor type 4
