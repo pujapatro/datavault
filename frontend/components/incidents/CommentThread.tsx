@@ -65,3 +65,5 @@ export function CommentThread({ incidentId }: { incidentId: number }) {
     </div>
   );
 }
+
+// minor update 2820
