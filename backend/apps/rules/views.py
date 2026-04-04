@@ -32,3 +32,5 @@ class RuleResultsView(generics.ListAPIView):
         return RuleResult.objects.filter(
             rule__datasource_id=self.kwargs["datasource_id"]
         ).select_related("rule")
+
+# refactor update 3402
