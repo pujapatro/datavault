@@ -61,3 +61,5 @@ class DriftForecast(models.Model):
 
     def __str__(self) -> str:
         return f"Forecast {self.column_name}.{self.metric_name} @ {self.forecast_date}"
+
+# refactor update 4668
