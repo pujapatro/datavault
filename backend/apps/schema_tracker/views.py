@@ -22,3 +22,5 @@ class ChangeListView(generics.ListAPIView):
 
     def get_queryset(self):
         return SchemaChangeEvent.objects.filter(datasource_id=self.kwargs["datasource_id"])
+
+# refactor update 2359
