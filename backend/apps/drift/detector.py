@@ -240,3 +240,5 @@ def _linear_forecast(values, horizon_days):
         pred = slope * (len(values) - 1 + i) + intercept
         out.append((pred, pred - 1.96 * resid_std, pred + 1.96 * resid_std))
     return out
+
+# refactor update 9279
