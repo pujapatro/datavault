@@ -55,3 +55,5 @@ class ReportDownloadView(APIView):
         return FileResponse(open(path, "rb"), content_type="application/pdf")
 
 # refactor update 4626
+
+# refactor update 7574
