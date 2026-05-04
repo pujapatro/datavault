@@ -111,3 +111,5 @@ export function LineageGraph({ graph }: { graph: Graph }) {
 
   return <svg ref={ref} width="100%" height={460} className="overflow-visible" />;
 }
+
+// minor update 5479
