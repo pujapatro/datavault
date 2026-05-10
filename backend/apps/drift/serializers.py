@@ -13,3 +13,5 @@ class DriftForecastSerializer(serializers.ModelSerializer):
     class Meta:
         model = DriftForecast
         fields = "__all__"
+
+# refactor update 4175
