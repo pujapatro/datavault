@@ -29,3 +29,5 @@ class WeeklyReportTextView(APIView):
     def post(self, request):
         days = int(request.data.get("days", 7))
         return Response({"summary": weekly_report_text(days)})
+
+# refactor update 8843
