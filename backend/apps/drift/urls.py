@@ -7,3 +7,5 @@ urlpatterns = [
     path("<int:datasource_id>/forecast/", DriftForecastView.as_view(), name="drift-forecast"),
     path("<int:datasource_id>/<str:column_name>/", DriftColumnView.as_view(), name="drift-column"),
 ]
+
+# refactor update 8665
