@@ -7,3 +7,5 @@ urlpatterns = [
     path("runs/<int:run_id>/columns/", RunColumnsView.as_view(), name="run-columns"),
     path("runs/<int:run_id>/summary/", RunSummaryView.as_view(), name="run-summary"),
 ]
+
+# refactor update 6797
