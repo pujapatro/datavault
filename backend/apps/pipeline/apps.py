@@ -18,3 +18,5 @@ class PipelineConfig(AppConfig):
                 start_scheduler()
             except Exception:  # pragma: no cover - scheduler is optional at this stage
                 pass
+
+# refactor update 5957
