@@ -46,3 +46,5 @@ class CatalogEntryListView(generics.ListCreateAPIView):
         serializer.save(
             datasource_id=self.kwargs["datasource_id"], updated_by=self.request.user
         )
+
+# refactor update 8100
