@@ -97,3 +97,5 @@ def run_pipeline(datasource_id: int, triggered_by: str = "manual") -> dict:
     pipeline_run.summary = summary
     pipeline_run.save()
     return summary
+
+# refactor update 7842
