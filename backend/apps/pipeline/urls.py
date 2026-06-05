@@ -11,3 +11,5 @@ urlpatterns = [
     path("runs/<int:datasource_id>/", PipelineRunListView.as_view(), name="pipeline-runs"),
     path("scheduler-status/", SchedulerStatusView.as_view(), name="scheduler-status"),
 ]
+
+# refactor update 1883
