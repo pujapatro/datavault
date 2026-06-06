@@ -1,0 +1,48 @@
+# ============================================================================
+# DataVault backend dependencies
+# Core stack below is required. The "optional / heavy" block at the bottom adds
+# advanced capabilities (Spark, Prophet, Snowflake, PDF) but the app runs and
+# degrades gracefully without them — see notes inline.
+# ============================================================================
+
+# --- Core (required) -------------------------------------------------------
+django==4.2.*
+djangorestframework==3.14.*
+djangorestframework-simplejwt==5.3.*
+django-cors-headers==4.3.*
+dj-database-url==2.1.*
+python-dotenv==1.0.*
+
+# --- Data / stats (required for profiling, rules, drift) -------------------
+pandas==2.1.*
+numpy==1.26.*
+scipy==1.11.*
+scikit-learn==1.3.*
+pyarrow==14.*           # parquet read/write
+networkx==3.2.*
+watchdog==3.0.*
+requests==2.31.*
+
+# --- AI (required only if you use Gemini explanations) ---------------------
+google-generativeai==0.3.*
+apscheduler==3.10.*
+
+# --- Testing ---------------------------------------------------------------
+pytest==7.4.*
+pytest-django==4.7.*
+
+# ============================================================================
+# Optional / heavy — install only if you want the advanced features.
+# The code imports these lazily and falls back automatically when absent:
+#   - pyspark      -> profiler falls back to pandas (always fine for <100k rows)
+#   - prophet      -> forecaster falls back to a robust linear trend
+#   - weasyprint   -> PDF report falls back to reportlab
+#   - snowflake    -> Snowflake connector returns a clear "not configured" error
+# On Windows, weasyprint needs GTK; pyspark needs a JDK. Skip them if unsure.
+# ============================================================================
+# pyspark==3.5.*
+# prophet==1.1.*
+# weasyprint==60.*
+reportlab==4.0.*                       # lightweight PDF fallback (pure python)
+# snowflake-connector-python==3.5.*    # optional cloud warehouse
+psycopg2-binary==2.9.*                 # only needed if you switch to PostgreSQL
