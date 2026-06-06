@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+.pytest_cache/
+
+# Django
+backend/media/
+backend/.env
+.env
+
+# Node / Next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+frontend/.env.local
+
+# OS
+.DS_Store
